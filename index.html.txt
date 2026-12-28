@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Рекламные ролики, логотипы и баннеры для бизнеса — за 5–7 дней</title>
+<meta name="description" content="Генерация коротких рекламных роликов, логотипов и дизайн рекламных баннеров для бизнеса. 3 работы, отзывы, бриф за 15 минут в MAX.">
+<style>
+  :root{--bg:#0d0d0d;--fg:#f5f5f5;--accent:#e63946;--muted:#9a9a9a;--card:#1a1a1a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+  header .bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.15) 0%,rgba(13,13,13,.85) 75%),#0d0d0d;z-index:1}
+  header .bg img{width:100%;height:100%;object-fit:cover;opacity:.55}
+  header .content{position:relative;z-index:2;padding:120px 0 80px;max-width:640px}
+  header h1{font-size:clamp(26px,5vw,48px);line-height:1.15;letter-spacing:-.5px}
+  header p.sub{font-size:clamp(15px,2.4vw,19px);color:#ddd;margin-top:14px;max-width:560px}
+  .cta{display:inline-block;margin-top:26px;background:var(--accent);color:#fff;font-weight:600;font-size:16px;padding:14px 28px;border-radius:8px;text-decoration:none}
+  .cta:hover{filter:brightness(1.12)}
+  .trust{margin-top:18px;font-size:13px;color:var(--muted)}
+  section{padding:72px 0}
+  .h{font-size:clamp(22px,3.4vw,34px);line-height:1.2;margin-bottom:8px}
+  .lede{color:var(--muted);font-size:16px;max-width:560px;margin-bottom:34px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--card);border-radius:10px;overflow:hidden}
+  .card .thumb{aspect-ratio:16/9;background:#262626;display:flex;align-items:center;justify-content:center;color:#777;font-size:14px}
+  .card .body{padding:18px 20px 22px}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .card p{font-size:14px;color:#ccc}
+  .card .fig{margin-top:10px;font-size:13px;color:var(--accent);font-weight:600}
+  .revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .rev{background:var(--card);border-radius:10px;padding:22px 20px}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .rev .av{width:44px;height:44px;border-radius:50%;background:#333;flex:0 0 44px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#888}
+  .rev .nm{font-weight:600;font-size:15px}.rev .co{font-size:13px;color:var(--muted)}
+  .rev blockquote{font-size:14px;color:#ddd;border-left:3px solid var(--accent);padding-left:14px}
+  .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:start}
+  .cinfo p{margin-bottom:8px;font-size:15px;color:#ddd}
+  .cinfo .mx{display:inline-block;margin-top:14px;background:var(--accent);color:#fff;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px}
+  form{display:flex;flex-direction:column;gap:12px;background:var(--card);padding:24px 22px;border-radius:10px}
+  form input,form textarea{background:#111;border:1px solid #333;color:#fff;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit}
+  form textarea{resize:vertical;min-height:90px}
+  form button{background:var(--accent);color:#fff;font-weight:600;font-size:15px;padding:13px 18px;border:none;border-radius:8px;cursor:pointer}
+  .pd{margin-top:6px;font-size:12px;color:var(--muted)}
+  .pd a{color:var(--muted);text-decoration:underline}
+  footer{padding:34px 0 56px;border-top:1px solid #222;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}header .content{padding:80px 0 60px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bg"><img src="" alt="Рекламный ролик, логотип и баннер для бизнеса" loading="lazy"></div>
+  <div class="wrap">
+    <div class="content">
+      <h1>Рекламные ролики, логотипы и баннеры для бизнеса — за 5–7 дней</h1>
+      <p class="sub">Генерация коротких рекламных роликов, логотипов и дизайн рекламных баннеров под вашу задачу — не «красиво», а приводит заявки.</p>
+      <a class="cta" href="#contact">Написать в MAX</a>
+      <div class="trust">3 работы в портфолио · отвечаю в MAX в течение дня</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="h">Что входит в работу</div>
+    <div class="lede">Не список услуг — 4 шага. Каждый — отдельный результат, не повтор названия.</div>
+    <div class="grid">
+      <div class="card"><div class="thumb">Кадр работы 1</div><div class="body"><h3>Бриф за 15 минут</h3><p>Переписка в MAX: ваша задача, кому ролик/баннер, где крутить — сторис, сайт, реклама.</p><div class="fig">Результат: понятная задача, не «сделайте что-нибудь»</div></div></div>
+      <div class="card"><div class="thumb">Кадр работы 2</div><div class="body"><h3>Сценарий и макет за 1 день</h3><p>Ролик — текст под 30 секунд с крючком в первые 3 секунды. Баннер/логотип — макет на согласование до отрисовки.</p><div class="fig">Результат: цепляет в 0–3 сек, а не «красиво получилось»</div></div></div>
+      <div class="card"><div class="thumb">Кадр работы 3</div><div class="body"><h3>Генерация, съёмка и отрисовка</h3><p>Ролик — кадры, склейка, титры, звук. Логотип и баннер — отрисовка. Один круг правок включён.</p><div class="fig">Результат: готовый материал, не «черновик на правки»</div></div></div>
+      <div class="card"><div class="thumb">Кадр работы 4</div><div class="body"><h3>Файлы под все форматы</h3><p>Ролик 9:16 + 16:9. Логотип — PNG с прозрачным фоном. Баннер — под размер площадки. В день сдачи.</p><div class="fig">Результат: один заказ — все форматы, без доплат</div></div></div>
+    </div>
+    <p style="margin-top:22px;font-size:13px;color:var(--muted)">От 5 000 ₽ за ролик, от 3 000 ₽ за логотип, от 2 000 ₽ за баннер — зависит от задачи. Точную цифру скажу в MAX после брифа за 15 минут.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="h">Отзывы</div>
+    <div class="lede">Два живых примера, не «20 отзывов для количества».</div>
+    <div class="revs">
+      <div class="rev">
+        <div class="who"><div class="av">И</div><div><div class="nm">Ирина, «Белая стоматология»</div><div class="co">Москва · ролик + баннер для сторис</div></div></div>
+        <blockquote>«Сделали ролик для клиники и баннер под акцию — за 6 дней. После ролика 40% заявок в первый месяц шло с видео, баннер кликают в два раза чаще старого. Бриф — 15 минут в мессенджере, макет согласовали с первого раза».</blockquote>
+      </div>
+      <div class="rev">
+        <div class="who"><div class="av">Д</div><div><div class="nm">Дмитрий, доставка «Еда-город»</div><div class="co">Казань · логотип и ролик для рекламы</div></div></div>
+        <blockquote>«Нужен был логотип и ролик под рекламу в ВК — сделали под ключ: сценарий, отрисовка, съёмка, монтаж. Не “пришлите материал” — прислали готовое: логотип с прозрачным фоном, ролик с титрами и звуком. Правок одна, по делу».</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="cinfo">
+        <div class="h">Контакты</div>
+        <div class="lede">Напишите в MAX — отвечу в течение дня, пришлю расчёт после брифа за 15 минут.</div>
+        <p>📞 +7 (___) ___-__-__ — звонки и сообщения по этому же номеру</p>
+        <p>✉️ <a href="mailto:hello@aleks-video.ru" style="color:var(--accent)">hello@aleks-video.ru</a> (почта заработает после настройки MX — сейчас не основной канал)</p>
+        <p>🌐 aleks-video.ru</p>
+        <p>📍 Серпухов(работаю по всей России — бриф и сдача онлайн)</p>
+        <p>🕘 пн–пт 10:00–19:00 МСК</p>
+        <a class="mx" href="https://max.ru/..." target="_blank" rel="noopener">Написать в MAX</a>
+      </div>
+      <form action="https://formspree.io/f/ТВОЙ-КОД" method="POST">
+        <input type="text" name="Имя" placeholder="Имя (необязательно)">
+        <input type="email" name="Email" placeholder="Email *" required>
+        <textarea name="Сообщение" placeholder="Задача — что нужно: ролик / логотип / баннер, кому, где крутить *" required></textarea>
+        <button type="submit">Отправить — отвечу в MAX в течение дня</button>
+        <label class="pd"><input type="checkbox" name="pd_consent" required style="width:auto;margin-right:8px">Согласен на обработку персональных данных — публикация отзыва и обратная связь. <a href="#">Политика конфиденциальности</a>.</label>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 · Рекламные ролики, логотипы и баннеры · aleks-video.ru</div>
+  <div>Работает на GitHub Pages — без плашек конструкторов</div>
+</footer>
+
+</body>
+</html>
